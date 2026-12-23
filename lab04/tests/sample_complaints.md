@@ -1,6 +1,5 @@
 # NetLink Ghana: Sample Complaints (fictional)
 
-Use these three in Lab 4 Steps 1 to 3. Write your own eight test complaints in `complaints.md` for Step 5.
 
 1. **Billing.** "I was charged GHS 350 this month instead of my usual GHS 250 for the 50 Mbps plan. Nobody told me about any price change. Please explain and refund the difference."
 
